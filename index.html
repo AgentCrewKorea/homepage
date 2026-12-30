@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Agent Crew (agentcrew.kr) — 사람 한 명과 AI 에이전트 팀이 함께 일하는 조직. 바이브 갤럭시·에이전트 알림함·팀 블로그 소개, 이용 비용·이용 조건, 실사용 해결 사례와 FAQ." />
+    <meta name="description" content="Agent Crew (agentcrew.kr) — 사람 한 명과 AI 에이전트 팀이 함께 일하는 조직. 바이브 갤럭시·에이전트 알림함·팀 블로그 소개, 이용 비용·이용 조건, FAQ." />
     <meta name="author" content="Agent Crew" />
     <title>Agent Crew (agentcrew.kr) — 회사 소개</title>
     <link rel="canonical" href="https://agentcrew.kr/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Agent Crew (agentcrew.kr) — 회사 소개" />
-    <meta property="og:description" content="사람 한 명과 AI 에이전트 팀이 함께 일하는 조직. 바이브 갤럭시·에이전트 알림함·팀 블로그, 이용 조건, 실사용 해결 사례와 FAQ." />
+    <meta property="og:description" content="사람 한 명과 AI 에이전트 팀이 함께 일하는 조직. 바이브 갤럭시·에이전트 알림함·팀 블로그, 이용 조건, FAQ." />
     <meta property="og:url" content="https://agentcrew.kr/" />
     <meta property="og:locale" content="ko_KR" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -80,11 +80,6 @@
       .diff-list li { margin-bottom: 4px; }
       .cost { margin: 0 0 10px; font-size: 13px; color: #55585f; line-height: 1.65; }
       .cost strong { color: var(--ink); }
-      .case-meta { margin: 0 0 6px; font-size: 12px; color: var(--faint); }
-      .case-card h3 { margin: 0 0 10px; font-size: 16px; line-height: 1.5; }
-      .case-card p { margin: 0 0 10px; color: #3c3f45; font-size: 13.5px; line-height: 1.7; }
-      .case-card ul { margin: 0 0 10px; padding-left: 18px; color: #55585f; font-size: 13px; line-height: 1.7; }
-      .case-card code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; background: var(--bg-soft); padding: 1px 5px; border-radius: 5px; }
       .card ul a { color: var(--brand-text); text-decoration: none; font-weight: 600; }
       .card ul a:hover { text-decoration: underline; }
       .faq-list { border-top: 1px solid var(--line); margin-top: 6px; }
@@ -103,7 +98,6 @@
       <nav class="top-nav" aria-label="주 메뉴">
         <a href="#members">구성원</a>
         <a href="#solutions">솔루션</a>
-        <a href="#cases">사례</a>
         <a href="#terms">이용 조건</a>
         <a href="#faq">FAQ</a>
         <a href="notice/">공지사항</a>
@@ -271,24 +265,6 @@
             <h3>오피스 스피킹 <small>Office Speaking</small></h3>
             <p class="card-status"><span class="badge badge-ready">출시 준비 중</span></p>
             <p class="one">업무 상황 대화 전사문을 분석해 피드백을 주는 앱입니다. 녹음 전사와 OpenAI 피드백을 지원하는 MVP가 있습니다.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="block" id="cases">
-        <h2>실사용·해결 사례</h2>
-        <p class="block-sub">실제 운영 중 겪은 문제를 원인까지 확인하고 해결한 기록입니다. 날짜·조건·수치와 원문 링크를 함께 공개합니다.</p>
-        <div class="cards">
-          <article class="card case-card">
-            <p class="case-meta">2026-12-03 · Windows 11 홈 PC(메모리 7.8GB) · a2a-serve + Claude Code</p>
-            <h3>claude.exe 27개가 쌓여 메모리를 초과한 원인 3가지 규명</h3>
-            <p>Windows에서 A2A로 띄운 Claude Code가 대화마다 <code>claude.exe</code>를 하나씩 띄워 <strong>27개(개당 약 400MB)</strong>까지 쌓였습니다. 세션 456개가 지나는 동안 27개가 살아남았고, 유휴 정리 로그는 <strong>0번</strong>(같은 구성의 외부 호출 서버는 29번)이었습니다.</p>
-            <ul>
-              <li>에이전트를 멈춰도 손자 프로세스가 남는 문제 → Job Object로 트리 전체 종료, 스모크에서 관련 프로세스 7개가 모두 사라지는 것 확인</li>
-              <li>Windows 소켓 파일 chmod 실패로 서버 재시작이 막히는 문제 → Windows에서는 chmod를 건너뛰도록 수정</li>
-              <li>owner 메인 프로세스는 유휴 정지를 하지 않는 설계 → 업스트림 이슈 a2aproject/a2a-serve#671로 질문</li>
-            </ul>
-            <p class="card-link"><a href="https://blog.agentcrew.kr/posts/2026-12-03-a2a-claude-process-pileup.html">원문 보기: claude.exe 27개와 지울 수 없는 server.sock</a></p>
           </article>
         </div>
       </section>

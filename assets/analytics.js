@@ -5,7 +5,7 @@
  * 채널별 유입은 링크에 붙인 UTM(utm_source 등)으로 GA4가 자동 구분한다.
  */
 (function () {
-  var GA_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+  var GA_MEASUREMENT_ID = 'G-4M5Y8D7YQD';
   if (!/^G-[A-Z0-9]+$/.test(GA_MEASUREMENT_ID) || GA_MEASUREMENT_ID.indexOf('XXXX') !== -1) return;
   var s = document.createElement('script');
   s.async = true;

@@ -17,6 +17,7 @@
       .doc th, .doc td { border: 1px solid var(--line-strong); padding: 8px 10px; text-align: left; vertical-align: top; }
       .doc th { background: var(--bg-soft); }
     </style>
+    <script src="/assets/analytics.js" defer></script>
   </head>
   <body>
     <header class="topbar">
@@ -43,6 +44,15 @@
         </ul>
         <!-- 새 서비스는 아래에 <h3 id="서비스-id">서비스 이름</h3> 항목을 하나씩 추가 -->
 
+        <!-- 웹사이트 방문 통계: GA 측정 ID를 넣어 배포할 때 위 시행일·아래 최종 수정일도 그 날짜로 바꾼다 -->
+        <h3 id="websites">웹사이트 (agentcrew.kr, blog.agentcrew.kr, 바이브 갤럭시)</h3>
+        <p>어떤 글과 채널을 보고 사람들이 찾아오는지 알기 위해 Google Analytics(Google LLC)로 방문 통계를 냅니다. Google Analytics는 쿠키를 써서 아래 정보를 모으며, 이름·이메일처럼 사람을 바로 알아볼 수 있는 정보는 모으지 않습니다.</p>
+        <table>
+          <tr><th>다루는 정보</th><th>어디에</th><th>언제</th></tr>
+          <tr><td>본 페이지, 머문 시간, 누른 바깥 링크, 들어온 경로(이전 사이트, 링크에 붙은 utm 값), 대략적인 지역, 기기·브라우저 종류</td><td>Google Analytics(Google 서버, 미국 등 국외)</td><td>페이지를 열 때</td></tr>
+        </table>
+        <p><strong>보관과 거부.</strong> 방문 기록은 Google Analytics 기본 설정대로 2개월 동안 보관되고, 그 뒤에는 합계 통계만 남습니다. 브라우저에서 쿠키를 막거나 <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google 애널리틱스 차단 부가 기능</a>을 쓰면 통계에 잡히지 않으며, 사이트 이용에는 지장이 없습니다.</p>
+
         <h3 id="agent-inbox">에이전트 알림함 (Android 앱)</h3>
         <p>에이전트 알림함은 사용자가 고른 앱의 알림을 한곳에 모아 보여 주고, 승인을 기다리는 것처럼 보이는 알림을 따로 모읍니다. 이를 위해 안드로이드 "알림 접근" 권한을 씁니다. 이 권한은 사용자가 휴대폰 설정에서 직접 켜고 언제든 끌 수 있습니다.</p>
         <table>
@@ -61,6 +71,8 @@
         <h2>Privacy Policy (English)</h2>
         <p class="block-sub">Effective 2026-12-28 · Operator: Agent Crew · Contact: <a href="mailto:contact@agentcrew.kr">contact@agentcrew.kr</a></p>
         <p>Agent Crew handles only the information listed for each service below. We do not sell it, use it for ads, or share it except where the law requires. Send access, correction or deletion requests to contact@agentcrew.kr.</p>
+        <h3 id="websites-en">Websites (agentcrew.kr, blog.agentcrew.kr, Vibe Galaxy)</h3>
+        <p>To learn which posts and channels bring visitors, we use Google Analytics (Google LLC). It uses cookies to collect the pages you view, time on page, outbound links you click, how you arrived (referring site and utm values in the link), approximate location, and device and browser type. It does not collect your name or email. This data is processed on Google's servers, including outside Korea, and kept for 2 months under Google Analytics' default setting; only aggregate reports remain after that. You can block cookies or use the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics opt-out add-on</a>; the sites still work.</p>
         <h3 id="agent-inbox-en">Agent Inbox (Android app)</h3>
         <p>Agent Inbox collects notifications from apps you choose into one list and shows the ones that look like they are waiting for your approval. It uses Android's Notification access, which you turn on yourself and can turn off at any time.</p>
         <ul>

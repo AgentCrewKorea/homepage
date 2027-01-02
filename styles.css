@@ -41,10 +41,7 @@ body {
   text-decoration: none;
 }
 
-.brand-mark { display: block; position: relative; width: 40px; height: 40px; overflow: hidden; flex: 0 0 40px; }
-.brand-mark img { display: block; position: absolute; left: 50%; top: 50%; width: 88px; height: 88px; max-width: none; transform: translate(-50%, -50%); }
-
-.brand-name { font-weight: 400; font-size: 18px; letter-spacing: .06em; white-space: nowrap; }
+.brand-logo { display: block; height: 30px; width: auto; }
 
 .top-nav { display: flex; gap: 22px; }
 .top-nav a {
@@ -187,6 +184,7 @@ footer {
 
 @media (max-width: 560px) {
   .topbar { height: auto; padding: 14px 18px; flex-wrap: wrap; gap: 12px; }
+  .brand-logo { height: 26px; }
   .top-nav { gap: 10px 14px; flex-wrap: wrap; max-width: 100%; }
   .footer-links { flex-wrap: wrap; }
   .page-shell { padding: 0 18px 48px; }
